@@ -1,0 +1,16 @@
+# Ignore Windows system folders
+Application Data/
+Cookies/
+Documents/
+Downloads/
+Favorites/
+Music/
+Pictures/
+Videos/
+*.log
+*.swp
+.idea/
+.vscode/
+*.tmp
+*.class
+*.DS_Store
